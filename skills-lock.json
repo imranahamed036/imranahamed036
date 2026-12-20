@@ -1,0 +1,152 @@
+{
+  "skills": {
+    "trading-alerts": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "db82cbf9de6e11c431a240761a4a39c1574af25e5f735301ea5c5a4ceec5f210",
+      "skillPath": "skills/trading-alerts/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-backtest": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "310443d87d3de4a64b7895a81cbf24d5393fb764637ca2da4b0cc20cde8563ab",
+      "skillPath": "skills/trading-backtest/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-broker": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "e7d27cb315f051cd518fff7abeda53c12466120b5bb0aeee9d0ad771f374bfa6",
+      "skillPath": "skills/trading-broker/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-chart": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "6b21466a7924241824907db877caaa52ff824cd45fed389e67892d82cf310cb8",
+      "skillPath": "skills/trading-chart/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-data": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "54be29156473bbe27f3cde1459f0281ac47dd2a9cdfb76aabe32021dbcf2aee5",
+      "skillPath": "skills/trading-data/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-earnings": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "ef600bbe0a7f1833f09f1523d668de65b2c1755787300006b5d056a388bac0ec",
+      "skillPath": "skills/trading-earnings/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-entry": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "64750526f610049216b386c09b7b3bf312a38b16fbeb3f4143c1851945093e7c",
+      "skillPath": "skills/trading-entry/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-fno": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "835ce300703f1cd710702dca50dd3f1ea4b71136ebafb992b9b970ee7e01c462",
+      "skillPath": "skills/trading-fno/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-insiders": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "082f30b94b5818b2152815823a99a86780e8f4bc37672c31860edcd910b6a42a",
+      "skillPath": "skills/trading-insiders/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-journal": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "564320f40bc3baa69dee50cfec6b5dc13df79b1df4bf3266c0cf3a607b9460c5",
+      "skillPath": "skills/trading-journal/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-market": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "b262edff9217523d6915f2caec6e3d5a6fd5e8e70687fbce0ba6f8652d6afd30",
+      "skillPath": "skills/trading-market/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-news": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "4d404bc4f6d342bac9c4841c5f73199f287583aca2a680e8a8069d48e66e629d",
+      "skillPath": "skills/trading-news/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-odds": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "a0750c988684658d7e40878cf0f81c307eae10b3ccf6acaab6cfac6bc332fd8a",
+      "skillPath": "skills/trading-odds/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-patterns": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "36f833caeec1e2e91dbcf6b598c7a4eb445e4ce6c6326bb5ebe865d060335aa2",
+      "skillPath": "skills/trading-patterns/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-plan": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "019014d91086901fcd69003675560e02cebe704cc0fbdcf7f3f2fae110c80428",
+      "skillPath": "skills/trading-plan/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-review": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "2ce22402af6bf6ce4392e4be2e6785ef97a77ec58169f666a23ab46947fe183d",
+      "skillPath": "skills/trading-review/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-risk": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "97c9f62afc38d99feee9593c0ab89c601f5c34cd7ce9771639f1b6ea4f092f7c",
+      "skillPath": "skills/trading-risk/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-scanner": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "91ea1c9e75e5a724ffa99778a368e6a291e08b1b97860761ab40d0ae3a41dbeb",
+      "skillPath": "skills/trading-scanner/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-setup": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "1e8fc29a589c84366f08fa892d049f69fd8bd68a556c8d191889510fdc020e13",
+      "skillPath": "skills/trading-setup/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-size": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "d1371f31e0c0299fe2d1dfd3ec0514b7a7b86b3283ac909fe6246c747286e2dc",
+      "skillPath": "skills/trading-size/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    },
+    "trading-start": {
+      "commit": "df92aab5437202810a8fc1a7b666d35c539e0b63",
+      "computedHash": "28376de73c62eec096433f7f0faced61e28b9834d2a99033b4ca2b4d1003ea23",
+      "skillPath": "skills/trading-start/SKILL.md",
+      "source": "reddygopalkrishna/trading-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
